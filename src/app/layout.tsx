@@ -7,6 +7,20 @@ export const metadata: Metadata = {
   title: "Toby Toys | Fun, Durable Dog Toys Your Pup Will Love",
   description:
     "Shop Toby Toys for tough, safe, and ridiculously fun dog toys. Chew toys, fetch toys, tug toys, and more — built to survive even the most enthusiastic chewers.",
+  openGraph: {
+    title: "Toby Toys | Fun, Durable Dog Toys Your Pup Will Love",
+    description:
+      "Tough, safe, and ridiculously fun dog toys. Built to survive even the most enthusiastic chewers.",
+    images: [{ url: "/toby.png", width: 1200, height: 630, alt: "Toby Toys" }],
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Toby Toys | Fun, Durable Dog Toys Your Pup Will Love",
+    description:
+      "Tough, safe, and ridiculously fun dog toys. Built to survive even the most enthusiastic chewers.",
+    images: ["/toby.png"],
+  },
 };
 
 export default function RootLayout({
