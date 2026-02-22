@@ -19,8 +19,7 @@ export const products: Product[] = [
     oldPrice: 19.99,
     rating: 4.9,
     reviews: 847,
-    image:
-      "https://images.unsplash.com/photo-1559840119-53e97c33b4df?w=600&q=80",
+    image: "/toby.png",
     badge: "Best Seller",
     badgeClass: "sale-badge",
     description:
