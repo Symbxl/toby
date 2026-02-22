@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #fdf6ee;
+  --color-peach: #fff0e0;
+  --color-bark: #4a2e1a;
+  --color-bark-light: #6b422a;
+  --color-tennis: #c8e635;
+  --color-tennis-dark: #a8c220;
+  --color-sky: #5bb5f0;
+  --color-sky-light: #d0ecff;
+  --color-coral: #ff6b6b;
+  --color-coral-light: #ffe0e0;
+  --color-golden: #f5a623;
+  --color-golden-light: #ffecc7;
+  --color-sage: #7cb69a;
+  --color-sage-light: #e0f2ea;
+  --color-warm-brown: #8b6545;
+
+  --font-sans: "Nunito", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Lilita One", "Nunito", ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  background: var(--color-cream);
+  color: var(--color-bark);
+}
+
+/* Paw print background pattern */
+.paw-pattern {
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%234a2e1a' fill-opacity='0.03'%3E%3Cellipse cx='30' cy='35' rx='6' ry='7'/%3E%3Ccircle cx='22' cy='25' r='3'/%3E%3Ccircle cx='38' cy='25' r='3'/%3E%3Ccircle cx='18' cy='32' r='2.5'/%3E%3Ccircle cx='42' cy='32' r='2.5'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Bone-shaped divider */
+.bone-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.bone-divider::before,
+.bone-divider::after {
+  content: '';
+  flex: 1;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, rgba(74, 46, 26, 0.1), transparent);
+  border-radius: 999px;
+}
+
+/* Wiggle animation for playful hover */
+@keyframes wiggle {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(-3deg); }
+  75% { transform: rotate(3deg); }
+}
+.hover-wiggle:hover {
+  animation: wiggle 0.4s ease-in-out;
+}
+
+/* Bounce on hover */
+@keyframes boop {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+.hover-boop:hover {
+  animation: boop 0.3s ease-in-out;
+}
+
+/* Tail wag */
+@keyframes wag {
+  0%, 100% { transform: rotate(-8deg); }
+  50% { transform: rotate(8deg); }
+}
+.animate-wag {
+  animation: wag 0.6s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+/* Product card */
+.product-card {
+  transition: all 0.3s ease;
+  border-radius: 1.25rem;
+}
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 48px rgba(74, 46, 26, 0.12);
+}
+
+/* Soft shadow */
+.soft-shadow {
+  box-shadow: 0 2px 12px rgba(74, 46, 26, 0.06);
+}
+
+/* Squiggly underline */
+.squiggly {
+  text-decoration-style: wavy;
+  text-decoration-color: var(--color-tennis);
+  text-underline-offset: 6px;
+  text-decoration-thickness: 2px;
+}
+
+/* Badge */
+.sale-badge {
+  background: var(--color-coral);
+  color: white;
+  font-weight: 800;
+  font-size: 0.7rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 9999px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.new-badge {
+  background: var(--color-tennis);
+  color: var(--color-bark);
+  font-weight: 800;
+  font-size: 0.7rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 9999px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
